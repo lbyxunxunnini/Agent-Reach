@@ -8,3 +8,7 @@ build/
 .env
 .agent-reach/
 *.log
+
+# Local AI instructions
+/AGENTS.md
+/CLAUDE.md
